@@ -1,0 +1,13 @@
+nonebot2[fastapi]
+nonebot-adapter-onebot
+you-get
+pillow
+requests
+qrcode
+yt-dlp
+yt-dlp-ejs
+deno
+cryptography
+PySocks
+websocket-client
+pycryptodome

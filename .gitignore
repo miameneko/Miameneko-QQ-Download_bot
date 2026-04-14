@@ -1,0 +1,43 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# 环境与密钥（切勿提交）
+.env
+.env.local
+
+# 本地配置与凭据
+config.json
+cookies.txt
+youtube_cookies.txt
+youtube_cookies.json
+youtube_cookies_auto.txt
+
+# 下载缓存
+download/
+
+# 第三方客户端 / 浏览器数据（体积大且含隐私）
+NapCat/
+NapCat.new/
+NapCat*.zip
+*.zip
+Qsign/
+chrome-win/
+chrome_profile/
+
+# 可选：内置 ffmpeg（若需提交请删除此行）
+ffmpeg/
+
+# 杂项
+.workbuddy/
+*.log
+.DS_Store
+Thumbs.db
